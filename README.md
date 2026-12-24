@@ -4,6 +4,7 @@
 - 🔭 I’m currently working on **products**
 
 - 🌱 I’m currently Worked on **Laravel Node Js, Express Js and vue js, React Js**
+- 🌱 I’m currently Learning **AI chatboots , LLM, Vector Database Rag**
 
 - 💬 Ask me about **laravel php, Node Js**
 
