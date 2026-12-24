@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on **products**
 
-- 🌱 I’m currently learning **Laravel Node Js and vue js, React Js**
+- 🌱 I’m currently learning **Laravel Node Js, Express Js and vue js, React Js**
 
 - 💬 Ask me about **laravel php, Node Js**
 
