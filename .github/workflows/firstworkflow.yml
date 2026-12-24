@@ -7,7 +7,6 @@ on:
 jobs:
   first-job:
     runs-on: ubuntu-latest
-
     steps:
       - name: Hello GitHub Action
         run: echo "Hello, world!"
