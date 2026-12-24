@@ -7,7 +7,7 @@ jobs:
           - name: welocome
             run: echo "Hello, world! welocome to second workflow"
 
-        bye-job:
+    bye-job:
         runs-on: ubuntu-latest
         steps:
           - name: goodbye
