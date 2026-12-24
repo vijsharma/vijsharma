@@ -3,13 +3,13 @@
 
 - 🔭 I’m currently working on **products**
 
-- 🌱 I’m currently learning **Laravel Node Js, Express Js and vue js, React Js**
+- 🌱 I’m currently Worked on **Laravel Node Js, Express Js and vue js, React Js**
 
 - 💬 Ask me about **laravel php, Node Js**
 
 - 📫 How to reach me **vijsharma93@gmail.com**
 
-<h3 align="left">Connect with me:</h3>
+<h3 align="left">Connect with me: 8802202074</h3>
 <p align="left">
 </p>
 
