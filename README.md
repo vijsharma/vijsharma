@@ -3,9 +3,9 @@
 
 - 🔭 I’m currently working on **products**
 
-- 🌱 I’m currently learning **Laravel and vue js**
+- 🌱 I’m currently learning **Laravel Node Js and vue js, React Js**
 
-- 💬 Ask me about **laravel php**
+- 💬 Ask me about **laravel php, Node Js**
 
 - 📫 How to reach me **vijsharma93@gmail.com**
 
